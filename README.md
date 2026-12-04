@@ -61,7 +61,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/immich-app/immich/main/design/immich-logo.svg" width="36" alt="Immich">
+      <img src="assets/immich-logo.svg" width="36" alt="Immich">
     </td>
     <td>
       <b><a href="https://github.com/immich-app/immich">Immich</a></b><br>
@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/dev/docs/assets/logo_leaf_white.svg" width="36" alt="Paperless-ngx">
+      <img src="assets/paperless-logo.svg" width="36" alt="Paperless-ngx">
     </td>
     <td>
       <b><a href="https://github.com/paperless-ngx/paperless-ngx">Paperless-ngx</a></b><br>
@@ -103,7 +103,7 @@
   <tr>
     <td>
       <a href="https://github.com/whosaidtim">
-        <img src="https://cdn.simpleicons.org/github/ffffff" width="28" alt="GitHub" />
+        <img src="assets/github.svg" width="28" alt="GitHub" />
       </a>
     </td>
     <td>
@@ -113,7 +113,7 @@
   <tr>
     <td>
       <a href="https://www.instagram.com/whosaidtim/">
-        <img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" alt="Instagram" />
+        <img src="assets/instagram.svg" width="28" alt="Instagram" />
       </a>
     </td>
     <td>
@@ -123,7 +123,7 @@
   <tr>
     <td>
       <a href="https://www.tiktok.com/@whosaidtim">
-        <img src="https://cdn.simpleicons.org/tiktok/ffffff" width="28" alt="TikTok" />
+        <img src="assets/tiktok.svg" width="28" alt="TikTok" />
       </a>
     </td>
     <td>
@@ -133,7 +133,7 @@
   <tr>
     <td>
       <a href="https://t.me/whosaidtim">
-        <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="28" alt="Telegram" />
+        <img src="assets/telegram.svg" width="28" alt="Telegram" />
       </a>
     </td>
     <td>
@@ -143,7 +143,7 @@
   <tr>
     <td>
       <a href="https://www.snapchat.com/add/whosaidtim">
-        <img src="https://cdn.simpleicons.org/snapchat/FFFC00" width="28" alt="Snapchat" />
+        <img src="assets/snapchat.svg" width="28" alt="Snapchat" />
       </a>
     </td>
     <td>
@@ -153,7 +153,7 @@
   <tr>
     <td>
       <a href="mailto:info@timxllr.de">
-        <img src="https://cdn.simpleicons.org/maildotru/ffffff" width="28" alt="E-Mail" />
+        <img src="assets/mail.svg" width="28" alt="E-Mail" />
       </a>
     </td>
     <td>
