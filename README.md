@@ -46,7 +46,7 @@
       <img src="https://raw.githubusercontent.com/immich-app/immich/main/design/immich-logo.svg" width="36" alt="Immich">
     </td>
     <td>
-      <b>Immich</b><br>
+      <b><a href="https://github.com/immich-app/immich">Immich</a></b><br>
       Zentrale Verwaltung, Organisation und Sicherung meiner persönlichen Fotos und Videos.
     </td>
   </tr>
@@ -55,7 +55,7 @@
       <img src="https://raw.githubusercontent.com/paperless-ngx/paperless-ngx/dev/docs/assets/logo_leaf_white.svg" width="36" alt="Paperless-ngx">
     </td>
     <td>
-      <b>Paperless-ngx</b><br>
+      <b><a href="https://github.com/paperless-ngx/paperless-ngx">Paperless-ngx</a></b><br>
       Digitale Dokumentenverwaltung und papierloses Büro.
     </td>
   </tr>
@@ -64,7 +64,7 @@
       <img src="assets/radiomat-icon.png" width="36" alt="Radiomat">
     </td>
     <td>
-      <b>Radiomat</b><br>
+      <b><a href="https://github.com/whosaidtim/radiomat">Radiomat</a></b><br>
       Webradio im Stil der VAG-Konzernoptik.
     </td>
   </tr>
@@ -73,17 +73,8 @@
       🔢
     </td>
     <td>
-      <b>Tracced</b><br>
+      <b><a href="https://github.com/whosaidtim/Tracced">Tracced</a></b><br>
       Kilometerstände, Zählerstände und andere Werte im Blick behalten.
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      🎬
-    </td>
-    <td>
-      <b>MediaSnaq</b><br>
-      Social-Media-Inhalte herunterladen und die eigene Mediensammlung erweitern.
     </td>
   </tr>
 </table>
