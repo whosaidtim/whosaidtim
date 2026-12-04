@@ -43,6 +43,24 @@
 <table>
   <tr>
     <td width="55" align="center">
+      <img src="assets/radiomat-icon.png" width="36" alt="Radiomat">
+    </td>
+    <td>
+      <b><a href="https://github.com/whosaidtim/radiomat">Radiomat</a></b><br>
+      Webradio im Stil der VAG-Konzernoptik.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      🔢
+    </td>
+    <td>
+      <b><a href="https://github.com/whosaidtim/Tracced">Tracced</a></b><br>
+      Kilometerstände, Zählerstände und andere Werte im Blick behalten.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <img src="https://raw.githubusercontent.com/immich-app/immich/main/design/immich-logo.svg" width="36" alt="Immich">
     </td>
     <td>
@@ -61,20 +79,11 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/radiomat-icon.png" width="36" alt="Radiomat">
+      ⛏️
     </td>
     <td>
-      <b><a href="https://github.com/whosaidtim/radiomat">Radiomat</a></b><br>
-      Webradio im Stil der VAG-Konzernoptik.
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      🔢
-    </td>
-    <td>
-      <b><a href="https://github.com/whosaidtim/Tracced">Tracced</a></b><br>
-      Kilometerstände, Zählerstände und andere Werte im Blick behalten.
+      <b><a href="https://craftycontrol.com">Crafty</a></b><br>
+      MC-Server.
     </td>
   </tr>
 </table>
