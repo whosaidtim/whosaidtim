@@ -157,6 +157,17 @@
   </tr>
   <tr>
     <td>
+      <a href="https://www.reddit.com/user/timxllr/">
+        <img src="assets/reddit.svg" width="28" alt="Reddit" />
+      </a>
+    </td>
+    <td align="center">•</td>
+    <td>
+      <a href="https://www.reddit.com/user/timxllr/">Reddit</a> <sub>(u/timxllr)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
       <a href="mailto:info@timxllr.de">
         <img src="assets/mail.svg" width="28" alt="E-Mail" />
       </a>
