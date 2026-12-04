@@ -19,13 +19,13 @@
 <h2 align="left">💻 Technologien & Tools</h2>
 
 <p align="left">
-  <img src="assets/java.svg?v=2" width="48" height="48" alt="Java" />
-  <img src="assets/flutter.svg?v=2" width="48" height="48" alt="Flutter" />
-  <img src="assets/git.svg?v=2" width="48" height="48" alt="Git" />
-  <img src="assets/linux.svg?v=2" width="48" height="48" alt="Linux" />
-  <img src="assets/docker.svg?v=2" width="48" height="48" alt="Docker" />
-  <img src="assets/antigravity.svg?v=2" width="48" height="48" alt="Google Antigravity" />
-  <img src="assets/opencode.svg?v=2" width="48" height="48" alt="OpenCode" />
+  <img src="assets/icons/java.svg" width="48" height="48" alt="Java" />
+  <img src="assets/icons/flutter.svg" width="48" height="48" alt="Flutter" />
+  <img src="assets/icons/git.svg" width="48" height="48" alt="Git" />
+  <img src="assets/icons/linux.svg" width="48" height="48" alt="Linux" />
+  <img src="assets/icons/docker.svg" width="48" height="48" alt="Docker" />
+  <img src="assets/icons/antigravity.svg" width="48" height="48" alt="Google Antigravity" />
+  <img src="assets/icons/opencode.svg" width="48" height="48" alt="OpenCode" />
 </p>
 
 
