@@ -83,7 +83,7 @@
     </td>
     <td>
       <b><a href="https://craftycontrol.com">Crafty</a></b><br>
-      MC-Server.
+      Eigener Minecraft-Server, verwaltet über Crafty Controller.
     </td>
   </tr>
 </table>
