@@ -102,7 +102,7 @@
 <table align="left">
   <tr>
     <td>
-      <a href="https://github.com/whosaidtim"><img src="assets/github.svg" width="28" alt="GitHub" /></a> • <a href="https://github.com/whosaidtim">GitHub</a>
+      <img src="assets/github.svg" width="28" alt="GitHub" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;GitHub
     </td>
     <td>
       <a href="https://github.com/whosaidtim">@whosaidtim</a>
@@ -110,7 +110,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://www.instagram.com/whosaidtim/"><img src="assets/instagram.svg" width="28" alt="Instagram" /></a> • <a href="https://www.instagram.com/whosaidtim/">Instagram</a>
+      <img src="assets/instagram.svg" width="28" alt="Instagram" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;Instagram
     </td>
     <td>
       <a href="https://www.instagram.com/whosaidtim/">@whosaidtim</a>
@@ -118,7 +118,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://www.tiktok.com/@whosaidtim"><img src="assets/tiktok.svg" width="28" alt="TikTok" /></a> • <a href="https://www.tiktok.com/@whosaidtim">TikTok</a>
+      <img src="assets/tiktok.svg" width="28" alt="TikTok" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;TikTok
     </td>
     <td>
       <a href="https://www.tiktok.com/@whosaidtim">@whosaidtim</a>
@@ -126,7 +126,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://t.me/whosaidtim"><img src="assets/telegram.svg" width="28" alt="Telegram" /></a> • <a href="https://t.me/whosaidtim">Telegram</a>
+      <img src="assets/telegram.svg" width="28" alt="Telegram" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;Telegram
     </td>
     <td>
       <a href="https://t.me/whosaidtim">@whosaidtim</a>
@@ -134,7 +134,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://www.snapchat.com/add/whosaidtim"><img src="assets/snapchat.svg" width="28" alt="Snapchat" /></a> • <a href="https://www.snapchat.com/add/whosaidtim">Snapchat</a>
+      <img src="assets/snapchat.svg" width="28" alt="Snapchat" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;Snapchat
     </td>
     <td>
       <a href="https://www.snapchat.com/add/whosaidtim">@whosaidtim</a>
@@ -142,7 +142,7 @@
   </tr>
   <tr>
     <td>
-      <a href="https://www.reddit.com/user/timxllr/"><img src="assets/reddit.svg" width="28" alt="Reddit" /></a> • <a href="https://www.reddit.com/user/timxllr/">Reddit</a>
+      <img src="assets/reddit.svg" width="28" alt="Reddit" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;Reddit
     </td>
     <td>
       <a href="https://www.reddit.com/user/timxllr/">u/timxllr</a>
@@ -150,7 +150,7 @@
   </tr>
   <tr>
     <td>
-      <a href="mailto:info@timxllr.de"><img src="assets/mail.svg" width="28" alt="E-Mail" /></a> • <a href="mailto:info@timxllr.de">E-Mail</a>
+      <img src="assets/mail.svg" width="28" alt="E-Mail" />&nbsp;&nbsp;<b>&#9679;</b>&nbsp;E-Mail
     </td>
     <td>
       <a href="mailto:info@timxllr.de">info@timxllr.de</a>
