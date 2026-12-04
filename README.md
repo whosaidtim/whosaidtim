@@ -19,7 +19,13 @@
 <h2 align="left">💻 Technologien & Tools</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,java,flutter,git,linux,docker" alt="Technologien und Tools" />
+  <img src="assets/java.svg" width="48" height="48" alt="Java" />
+  <img src="assets/flutter.svg" width="48" height="48" alt="Flutter" />
+  <img src="assets/git.svg" width="48" height="48" alt="Git" />
+  <img src="assets/linux.svg" width="48" height="48" alt="Linux" />
+  <img src="assets/docker.svg" width="48" height="48" alt="Docker" />
+  <img src="assets/antigravity.svg" width="48" height="48" alt="Google Antigravity" />
+  <img src="assets/opencode.svg" width="48" height="48" alt="OpenCode" />
 </p>
 
 
