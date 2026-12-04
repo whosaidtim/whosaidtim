@@ -111,6 +111,11 @@
     <td align="center"><a href="https://www.instagram.com/whosaidtim/">@whosaidtim</a></td>
   </tr>
   <tr>
+    <td align="center">Threads</td>
+    <td align="center"><img src="assets/threads.svg" width="28" alt="Threads" /></td>
+    <td align="center"><a href="https://www.threads.net/@whosaidtim">@whosaidtim</a></td>
+  </tr>
+  <tr>
     <td align="center">TikTok</td>
     <td align="center"><img src="assets/tiktok.svg" width="28" alt="TikTok" /></td>
     <td align="center"><a href="https://www.tiktok.com/@whosaidtim">@whosaidtim</a></td>
