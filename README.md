@@ -55,6 +55,15 @@
   </tr>
   <tr>
     <td align="center">
+      <img src="https://raw.githubusercontent.com/whosaidtim/radiomat/main/assets/app-icon.png" width="36" alt="Radiomat">
+    </td>
+    <td>
+      <b>Radiomat</b><br>
+      Webradio im Stil der VAG-Konzernoptik.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       🔢
     </td>
     <td>
