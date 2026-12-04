@@ -55,7 +55,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/whosaidtim/radiomat/main/assets/app-icon.png" width="36" alt="Radiomat">
+      <img src="assets/radiomat-icon.png" width="36" alt="Radiomat">
     </td>
     <td>
       <b>Radiomat</b><br>
