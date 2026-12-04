@@ -101,38 +101,38 @@
 
 <table align="left">
   <tr>
-    <td align="left">GitHub</td>
+    <td align="center">GitHub</td>
     <td align="center"><img src="assets/github.svg" width="28" alt="GitHub" /></td>
-    <td align="right"><a href="https://github.com/whosaidtim">@whosaidtim</a></td>
+    <td align="center"><a href="https://github.com/whosaidtim">@whosaidtim</a></td>
   </tr>
   <tr>
-    <td align="left">Instagram</td>
+    <td align="center">Instagram</td>
     <td align="center"><img src="assets/instagram.svg" width="28" alt="Instagram" /></td>
-    <td align="right"><a href="https://www.instagram.com/whosaidtim/">@whosaidtim</a></td>
+    <td align="center"><a href="https://www.instagram.com/whosaidtim/">@whosaidtim</a></td>
   </tr>
   <tr>
-    <td align="left">TikTok</td>
+    <td align="center">TikTok</td>
     <td align="center"><img src="assets/tiktok.svg" width="28" alt="TikTok" /></td>
-    <td align="right"><a href="https://www.tiktok.com/@whosaidtim">@whosaidtim</a></td>
+    <td align="center"><a href="https://www.tiktok.com/@whosaidtim">@whosaidtim</a></td>
   </tr>
   <tr>
-    <td align="left">Telegram</td>
+    <td align="center">Telegram</td>
     <td align="center"><img src="assets/telegram.svg" width="28" alt="Telegram" /></td>
-    <td align="right"><a href="https://t.me/whosaidtim">@whosaidtim</a></td>
+    <td align="center"><a href="https://t.me/whosaidtim">@whosaidtim</a></td>
   </tr>
   <tr>
-    <td align="left">Snapchat</td>
+    <td align="center">Snapchat</td>
     <td align="center"><img src="assets/snapchat.svg" width="28" alt="Snapchat" /></td>
-    <td align="right"><a href="https://www.snapchat.com/add/whosaidtim">@whosaidtim</a></td>
+    <td align="center"><a href="https://www.snapchat.com/add/whosaidtim">@whosaidtim</a></td>
   </tr>
   <tr>
-    <td align="left">Reddit</td>
+    <td align="center">Reddit</td>
     <td align="center"><img src="assets/reddit.svg" width="28" alt="Reddit" /></td>
-    <td align="right"><a href="https://www.reddit.com/user/timxllr/">u/timxllr</a></td>
+    <td align="center"><a href="https://www.reddit.com/user/timxllr/">u/timxllr</a></td>
   </tr>
   <tr>
-    <td align="left">E-Mail</td>
+    <td align="center">E-Mail</td>
     <td align="center"><img src="assets/mail.svg" width="28" alt="E-Mail" /></td>
-    <td align="right"><a href="mailto:info@timxllr.de">info@timxllr.de</a></td>
+    <td align="center"><a href="mailto:info@timxllr.de">info@timxllr.de</a></td>
   </tr>
 </table>
