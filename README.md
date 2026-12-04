@@ -102,79 +102,58 @@
 <table align="left">
   <tr>
     <td>
-      <a href="https://github.com/whosaidtim">
-        <img src="assets/github.svg" width="28" alt="GitHub" />
-      </a>
+      <a href="https://github.com/whosaidtim"><img src="assets/github.svg" width="28" alt="GitHub" /></a> • <a href="https://github.com/whosaidtim">GitHub</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="https://github.com/whosaidtim">GitHub</a> <sub>(@whosaidtim)</sub>
+      <a href="https://github.com/whosaidtim">@whosaidtim</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://www.instagram.com/whosaidtim/">
-        <img src="assets/instagram.svg" width="28" alt="Instagram" />
-      </a>
+      <a href="https://www.instagram.com/whosaidtim/"><img src="assets/instagram.svg" width="28" alt="Instagram" /></a> • <a href="https://www.instagram.com/whosaidtim/">Instagram</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="https://www.instagram.com/whosaidtim/">Instagram</a> <sub>(@whosaidtim)</sub>
+      <a href="https://www.instagram.com/whosaidtim/">@whosaidtim</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://www.tiktok.com/@whosaidtim">
-        <img src="assets/tiktok.svg" width="28" alt="TikTok" />
-      </a>
+      <a href="https://www.tiktok.com/@whosaidtim"><img src="assets/tiktok.svg" width="28" alt="TikTok" /></a> • <a href="https://www.tiktok.com/@whosaidtim">TikTok</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="https://www.tiktok.com/@whosaidtim">TikTok</a> <sub>(@whosaidtim)</sub>
+      <a href="https://www.tiktok.com/@whosaidtim">@whosaidtim</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://t.me/whosaidtim">
-        <img src="assets/telegram.svg" width="28" alt="Telegram" />
-      </a>
+      <a href="https://t.me/whosaidtim"><img src="assets/telegram.svg" width="28" alt="Telegram" /></a> • <a href="https://t.me/whosaidtim">Telegram</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="https://t.me/whosaidtim">Telegram</a> <sub>(@whosaidtim)</sub>
+      <a href="https://t.me/whosaidtim">@whosaidtim</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://www.snapchat.com/add/whosaidtim">
-        <img src="assets/snapchat.svg" width="28" alt="Snapchat" />
-      </a>
+      <a href="https://www.snapchat.com/add/whosaidtim"><img src="assets/snapchat.svg" width="28" alt="Snapchat" /></a> • <a href="https://www.snapchat.com/add/whosaidtim">Snapchat</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="https://www.snapchat.com/add/whosaidtim">Snapchat</a> <sub>(@whosaidtim)</sub>
+      <a href="https://www.snapchat.com/add/whosaidtim">@whosaidtim</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://www.reddit.com/user/timxllr/">
-        <img src="assets/reddit.svg" width="28" alt="Reddit" />
-      </a>
+      <a href="https://www.reddit.com/user/timxllr/"><img src="assets/reddit.svg" width="28" alt="Reddit" /></a> • <a href="https://www.reddit.com/user/timxllr/">Reddit</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="https://www.reddit.com/user/timxllr/">Reddit</a> <sub>(u/timxllr)</sub>
+      <a href="https://www.reddit.com/user/timxllr/">u/timxllr</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="mailto:info@timxllr.de">
-        <img src="assets/mail.svg" width="28" alt="E-Mail" />
-      </a>
+      <a href="mailto:info@timxllr.de"><img src="assets/mail.svg" width="28" alt="E-Mail" /></a> • <a href="mailto:info@timxllr.de">E-Mail</a>
     </td>
-    <td align="center">•</td>
     <td>
-      <a href="mailto:info@timxllr.de">E-Mail</a> <sub>(info@timxllr.de)</sub>
+      <a href="mailto:info@timxllr.de">info@timxllr.de</a>
     </td>
   </tr>
 </table>
