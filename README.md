@@ -61,6 +61,15 @@
   </tr>
   <tr>
     <td align="center">
+      <img src="assets/lidl.svg" width="36" alt="Lidl Plus">
+    </td>
+    <td>
+      <b><a href="https://github.com/whosaidtim/lidl-plus">Lidl Plus</a></b><br>
+      Lädt digitale Lidl-Kassenbons und speichert sie lokal als PDF.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <img src="assets/immich-logo.svg" width="36" alt="Immich">
     </td>
     <td>
