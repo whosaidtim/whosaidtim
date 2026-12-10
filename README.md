@@ -61,7 +61,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/lidl.svg" width="36" alt="Lidl Plus">
+      <img src="assets/lidl-icon.png" width="36" alt="Lidl Plus">
     </td>
     <td>
       <b><a href="https://github.com/whosaidtim/lidl-plus">Lidl Plus</a></b><br>
